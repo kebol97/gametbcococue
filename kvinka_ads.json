@@ -1,0 +1,16 @@
+{
+  "show_ads": true,
+  "banner_id": "ca-app-pub-5135473927373558/7171280405",
+  "interstitial_id": "ca-app-pub-5135473927373558/8125269427",
+  "native_id": "ca-app-pub-5135473927373558/6762544304",
+  "rewarded_id": "ca-app-pub-5135473927373558/5802037615",
+  "app_open_id": "ca-app-pub-5135473927373558/9278568995",
+  "interstitial_interval_min": 1,
+  "app_open_interval_min": 0,
+
+  "unity_game_id": "800525536",
+  "unity_test_mode": false,
+  "unity_banner_id": "Banner_Android",
+  "unity_interstitial_id": "Interstitial_Android",
+  "unity_rewarded_id": "Rewarded_Android"
+}
